@@ -1,0 +1,10 @@
+FROM ghcr.io/browserless/chromium:latest
+
+# Render provides PORT env var
+ENV PORT=3000
+ENV CONCURRENT=5
+ENV QUEUED=10
+ENV TIMEOUT=120000
+ENV TOKEN=${CHROME_TOKEN}
+
+EXPOSE 3000

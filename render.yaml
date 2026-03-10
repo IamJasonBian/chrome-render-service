@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: chrome-headless
+    runtime: docker
+    plan: starter
+    envVars:
+      - key: CONCURRENT
+        value: "5"
+      - key: QUEUED
+        value: "10"
+      - key: TIMEOUT
+        value: "120000"
+      - key: TOKEN
+        generateValue: true
